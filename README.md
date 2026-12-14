@@ -20,11 +20,12 @@ I am an Electrical Engineering and Economics undergraduate at UC San Diego focus
 
 ## Featured Open-Source Repositories
 
-1. **[Active-Motorized-AFO](https://github.com/PareshPrabhuraj/Active-Motorized-AFO)** - Assistive powered ankle-foot orthosis featuring a 32,132-facet TPU CAD chassis, 4th-order active bandpass sEMG conditioning (20 Hz - 450 Hz), and EMA envelope control.
-2. **[esp32-breathe-web](https://github.com/PareshPrabhuraj/esp32-breathe-web)** - Embedded ESP32-S3 telemetry and real-time browser visualization with non-blocking PWM breathing and perceptual gamma mapping.
-3. **[Honors-Digital-Electronics](https://github.com/PareshPrabhuraj/Honors-Digital-Electronics)** - Custom 2-layer PCB CAM/Gerber packages, ODB++ layouts, and NI Multisim digital logic simulations.
-4. **[BIGHERO6IX](https://github.com/PareshPrabhuraj/BIGHERO6IX)** ([Live Demo](https://pareshprabhuraj.github.io/BIGHERO6IX/)) - UCSD ECE 5 autonomous PID line-following robot built on ESP32-S3 and a 7-channel LDR sensor array (4th Place Drag Race: 9.75s; 5th Place Loop: 14 laps).
-5. **[Linea](https://github.com/PareshPrabhuraj/Linea)** - Autonomous cross-border freight dispatcher with Watchdog safety gate, Claude routing (`claude-sonnet-5-5` / `claude-haiku-5-5`), React console, and ESP32-S3 discrete GPIO 4/5/6 RGB desk beacon.
+1. **[pdn-nism-toolkit](https://github.com/PareshPrabhuraj/pdn-nism-toolkit)** - Open-source Python toolkit for Power Distribution Network (PDN) target-impedance design, 2-port shunt-through VNA S21 extraction, Non-Invasive Stability Measurement (NISM) phase-margin estimation, SCPI/PyVISA sweep automation, and analytical LTspice VRM benchmarks.
+2. **[Active-Motorized-AFO](https://github.com/PareshPrabhuraj/Active-Motorized-AFO)** - Assistive powered ankle-foot orthosis featuring a 32,132-facet TPU CAD chassis, 4th-order active bandpass sEMG conditioning (20 Hz - 450 Hz), and EMA envelope control.
+3. **[esp32-breathe-web](https://github.com/PareshPrabhuraj/esp32-breathe-web)** - Embedded ESP32-S3 telemetry and real-time browser visualization with non-blocking PWM breathing and perceptual gamma mapping.
+4. **[Honors-Digital-Electronics](https://github.com/PareshPrabhuraj/Honors-Digital-Electronics)** - Custom 2-layer PCB CAM/Gerber packages, ODB++ layouts, and NI Multisim digital logic simulations.
+5. **[BIGHERO6IX](https://github.com/PareshPrabhuraj/BIGHERO6IX)** ([Live Demo](https://pareshprabhuraj.github.io/BIGHERO6IX/)) - UCSD ECE 5 autonomous PID line-following robot built on ESP32-S3 and a 7-channel LDR sensor array (4th Place Drag Race: 9.75s; 5th Place Loop: 14 laps).
+6. **[Linea](https://github.com/PareshPrabhuraj/Linea)** - Autonomous cross-border freight dispatcher with Watchdog safety gate, Claude routing (`claude-sonnet-5-5` / `claude-haiku-5-5`), React console, and ESP32-S3 discrete GPIO 4/5/6 RGB desk beacon.
 
 ---
 
