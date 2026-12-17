@@ -1,6 +1,6 @@
 # Paresh Prabhu Raj
 
-**UC San Diego** | `ECE-BS-002` B.S. Electrical Engineering (Power Engineering Specialization) + Intended B.A. Economics | Expected Dec. 2028
+**UC San Diego** | B.A. in Electrical Engineering and Society | Expected Dec. 2028
 
 [LinkedIn](https://linkedin.com/in/pareshprabhuraj) · [GitHub](https://github.com/PareshPrabhuraj) · [ECE 5 Robot Showcase](https://pareshprabhuraj.github.io/BIGHERO6IX/) · `pprabhuraj@ucsd.edu` · `pareshprabhuraj@gmail.com`
 
@@ -8,7 +8,7 @@
 
 ## Engineering Focus & Experience
 
-I am an Electrical Engineering and Economics undergraduate at UC San Diego focused on power integrity, power delivery networks (PDN), embedded hardware firmware, and autonomous mechatronic systems.
+I study Electrical Engineering and Society at UC San Diego. My interests include power systems, embedded hardware, robotics and economics.
 
 - **Hardware Systems & Power Integrity Intern | Picotest** (Mentored by Steve Sandler): Conducted 2-port shunt-through VNA impedance measurements, Picotest J2102B common-mode coaxial isolation, Non-Invasive Stability Measurement (NISM) VRM loop stability analysis, and PyVISA/GPIB instrumentation automation.
 - **Builder | Stealth Mode Startup**: Power delivery, power integrity, and nodal energy systems.
